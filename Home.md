@@ -89,3 +89,6 @@ Simplified deployments: Automate updates and rollbacks with confidence.
 
 # Released Versions
 v2.3.7.6.1
+
+# Clone released version:
+git clone --depth 1 --branch v2.3.7.6.1 https://github.com/cisco-en-programmability/catalyst-center-ansible-iac.git
