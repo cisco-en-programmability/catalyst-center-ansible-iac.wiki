@@ -13,7 +13,7 @@ It includes:
 Streamline Catalyst Center provisioning with ready-to-use Ansible playbooks. Automate configurations and simplify network management tasks.
 
 ## Input validation schemas: 
-Yamale-based input validation schemas ensure user input accuracy for the playbooks by validating user input before execution. This significantly reduces the potential for human error and ensures consistent, reliable results. Prevent costly mistakes and maintain configuration integrity with automated input checks.
+Python Yamale based input validation schemas ensure user input accuracy for the playbooks by validating user input before execution. This significantly reduces the potential for human error and ensures consistent, reliable results. Prevent costly mistakes and maintain configuration integrity with automated input checks.
 
 ## Comprehensive guides: 
 Comprehensive guides provide detailed instructions and practical examples for various Catalyst Center configuration use cases. Learn how to  deploy, update, and maintain your network infrastructure with step-by-step guidance and best practices.  These resources empower you to effectively manage your network throughout its lifecycle.
@@ -22,7 +22,7 @@ Comprehensive guides provide detailed instructions and practical examples for va
 Jumpstart your automation journey with sample input files that demonstrate proper formatting and supported values. Quickly create your own input configurations by adapting these examples, saving time and reducing errors. Use these pre-populated templates as a foundation for customizing your Catalyst Center deployments.
 
 ## Sample Jinja Based template:
-Enhance scalability and flexibility with Jinja-based template support.  These templates empower you to dynamically generate input configurations, adapting to various deployments with ease.  Simplify complex configurations and streamline repetitive tasks by leveraging the power of Jinja templating within your Ansible playbooks.
+Enhance scalability and flexibility with Jinja-based template support.  These templates empower you to dynamically generate input configurations, adapting to various deployments with ease.  Simplify complex configurations and streamline repetitive tasks by leveraging the power of Jinja template within your Ansible playbooks.
 
 ### Embrace infrastructure as code and manage your entire Catalyst Center configuration through Git. This repository provides the tools and guidance to make Git your single source of truth, ensuring:
 
@@ -30,7 +30,7 @@ Complete version control: Track every change and easily revert to previous state
 Increased collaboration: Simplify teamwork with a centralized and transparent platform.
 Improved reliability: Reduce errors and ensure consistent configurations across your network.
 Simplified deployments: Automate updates and rollbacks with confidence.
-# Enterprise Usecases
+# Enterprise Use cases
 ![Alt text](https://github.com/cisco-en-programmability/catalyst-center-ansible-iac/blob/main/images/enterpriseUsecases.png)
 
 # Table of Contents
@@ -52,13 +52,13 @@ Simplified deployments: Automate updates and rollbacks with confidence.
 - [Catalyst Center Device Credentials configurations and assignment](https://github.com/cisco-en-programmability/catalyst-center-ansible-iac/blob/main/workflows/device_credentials/#readme)
 - [Catalyst Center Network Settings (Servers, Banners, TZ, SNMP, Logging, Telemetry Management](https://github.com/cisco-en-programmability/catalyst-center-ansible-iac/blob/main/workflows/network_settings/#readme)
 - [Catalyst Center Network Settings Global Ip Pools and Site Pools reservation Management](https://github.com/cisco-en-programmability/catalyst-center-ansible-iac/blob/main/workflows/network_settings/#readme)
-- [Catalyst Center Devces Discovery](https://github.com/cisco-en-programmability/catalyst-center-ansible-iac/blob/main/workflows/device_discovery/#readme)
+- [Catalyst Center Devices Discovery](https://github.com/cisco-en-programmability/catalyst-center-ansible-iac/blob/main/workflows/device_discovery/#readme)
 - [Catalyst Center Device Inventory and device management](https://github.com/cisco-en-programmability/catalyst-center-ansible-iac/blob/main/workflows/workflows/inventory#readme)
 - [Catalyst Center Plug and Play Device Onboarding](https://github.com/cisco-en-programmability/catalyst-center-ansible-iac/blob/main/workflows/plug_and_play/README.md)
 - [Catalyst Center Device Provisioning and Re-Provisioning Management](https://github.com/cisco-en-programmability/catalyst-center-ansible-iac/blob/main/workflows/provision/README.md)
 
 ## Day2 Configurations (Underlay automation and SD Access fabric)
-- [Catalyst Cennter Underlay Automation (LAN Automation) Management](https://github.com/cisco-en-programmability/catalyst-center-ansible-iac/blob/main/workflows/lan_automation/#readme)
+- [Catalyst Center Underlay Automation (LAN Automation) Management](https://github.com/cisco-en-programmability/catalyst-center-ansible-iac/blob/main/workflows/lan_automation/#readme)
 - [Catalyst Center SDA Fabric Site and Fabric Zones](https://github.com/cisco-en-programmability/catalyst-center-ansible-iac/blob/main/workflows/sda_fabric_sites_zones/README.md)
 - [Catalyst Center SDA Fabric Transits (IP and SDA) Management](https://github.com/cisco-en-programmability/catalyst-center-ansible-iac/blob/main/workflows/sda_fabric_transits/README.md)
 - [Catalyst Center Virtual Networks and L3 Anycast Gateways and L2 Vlans](https://github.com/cisco-en-programmability/catalyst-center-ansible-iac/blob/main/workflows/sda_virtual_networks_l2l3_gateways/README.md)
@@ -67,7 +67,7 @@ Simplified deployments: Automate updates and rollbacks with confidence.
 - [Catalyst Center SDA Extranet Policies Management](https://github.com/cisco-en-programmability/catalyst-center-ansible-iac/blob/main/workflows/sda_fabric_extranet_policy/README.md)
 
 ## DayN Operation (Software Upgrade, Compliance, Events, Provisioning, backups and Assurance)
-- [Catalyst Center Devces Software image management (SWIM)](https://github.com/cisco-en-programmability/catalyst-center-ansible-iac/blob/main/workflows/swim/README.md)
+- [Catalyst Center Devices Software image management (SWIM)](https://github.com/cisco-en-programmability/catalyst-center-ansible-iac/blob/main/workflows/swim/README.md)
 - [Catalyst Center Device compliance and remidiation](https://github.com/cisco-en-programmability/catalyst-center-ansible-iac/blob/main/workflows/network_compliance/README.md)
 - [Catalyst Center Notification Destination and Events Subscription](https://github.com/cisco-en-programmability/catalyst-center-ansible-iac/blob/main/workflows/events_and_notifications/README.md)
 - [Catalyst Center Devices Replacement Management](https://github.com/cisco-en-programmability/catalyst-center-ansible-iac/blob/main/workflows/device_replacement_rma/README.md)
